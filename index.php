@@ -23,7 +23,7 @@ include 'include/header.php';
                 <p class="lead text-muted mb-4 fs-4 border-start border-4 border-primary ps-3">BSc (CSE) | MSc (Jahangirnagar University) | CEO @ Globix.tech</p>
                 <p class="mb-5 text-secondary fs-5" style="text-align: justify;">A dedicated researcher in deep learning & networking, an e‑commerce entrepreneur, and a passionate full-stack developer. Committed to leveraging advanced technology and innovation for sustainable agriculture, seamless connectivity, and social good.</p>
                 <div class="d-flex flex-wrap gap-3">
-                    <a href="assets/files/cv.pdf" class="btn btn-primary btn-lg rounded-pill px-4 shadow-sm" download><i class="fas fa-download me-2"></i>Download CV</a>
+                    <a href="assets/CV of Syed Mominul Islam.pdf" class="btn btn-primary btn-lg rounded-pill px-4 shadow-sm" download><i class="fas fa-download me-2"></i>Download CV</a>
                     <a href="contact.php" class="btn btn-outline-dark btn-lg rounded-pill px-4 shadow-sm"><i class="fas fa-paper-plane me-2"></i>Contact Me</a>
                 </div>
             </div>

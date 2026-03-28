@@ -63,15 +63,14 @@ include 'include/header.php';
                 <div class="card p-4 shadow-sm border-0 social-card position-relative overflow-hidden">
                     <div class="position-absolute top-0 start-0 w-100 bg-warning" style="height: 4px;"></div>
                     <div class="d-flex justify-content-between align-items-start mb-2">
-                        <h5 class="fw-bold text-dark mb-0">Bilingual Speech Emotion Recognition</h5>
+                        <h5 class="fw-bold text-dark mb-0">Bilingual Speech Emotion Recognition: Transfer Learning and Real-Time
+Applications</h5>
                         <span class="badge bg-warning text-dark px-3 py-2 shadow-sm"><i class="fas fa-spinner fa-spin me-1"></i>Under Review</span>
                     </div>
                     <p class="text-muted small mb-3"><i class="fas fa-book me-2"></i>Submitted to: <em>Journal of Audio Processing, 2025</em></p>
-                    <p class="mb-3" style="text-align: justify;">
-                        Research focused on developing a transformer-based model capable of accurately recognizing emotions from a Bengali-English code-mixed speech dataset.
-                    </p>
+                    <p class="mb-3" style="text-align: justify;"><strong>ABSTRACT:</strong> Background: Speech emotion recognition (SER) is a fundamental component of human-machine interaction, with applications in healthcare, customer service, and education. Real-time SER can enhance the effectiveness and naturalness of these interactions. Objective: This study investigates the use of transfer learning to fine-tune pre-trained deep learning models from image identification, audio embedding creation, and automatic voice recognition domains to improve SER performance. Methods: We utilized four English datasets (TESS, RAVDESS, SAVEE, CREMA-D) and two Bengali datasets (SUBESCO, BSER) to fine-tune the pre-trained models. Furthermore, we also created a bilingual dataset by combining all the datasets. Results: Our proposed transfer learning approach outperformed previous benchmarks, achieving accuracies of 99.64% (TESS), 88.54% (RAVDESS), 78.12% (SAVEE), 72.53% (CREMA-D), 95.0% (SUBESCO), and 87.41% (BSER). The combined dataset accuracy was 86.51%. In real-time evaluation, the system achieved a weighted F1 score of 58.77%. Conclusion: The proposed study demonstrates that transfer learning is an effective strategy for enhancing the performance of speech emotion detection models across multiple languages. The real-time system shows promise for real-world applications. The study’s cost-effective and flexible approach highlights the potential of transfer learning to advance the field of speech emotion recognition.<br><br><strong>Keywords:</strong> Speech Emotion Recognition, Transfer Learning, Real-Time Systems, Bilingual Datasets, Human-Machine Interaction</p>
                     <div>
-                        <a href="#" class="btn btn-sm btn-light text-primary border shadow-sm"><i class="fas fa-link me-2"></i>Paper Link (Coming Soon)</a>
+                        <a href="assets/files/research/Bilingual Speech Emotion Recognition.pdf" target="_blank" class="btn btn-sm btn-light text-primary border shadow-sm"><i class="fas fa-file-pdf me-2"></i>Read Paper</a>
                     </div>
                 </div>
             </div>

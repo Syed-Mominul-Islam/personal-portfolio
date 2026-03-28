@@ -12,18 +12,17 @@ include 'include/header.php';
         <h3 class="mb-4">📜 Certificates & Awards</h3>
         <div class="row g-4">
             <?php
-            // Simulate 15 certificate entries (you can replace with database or array)
             $certificates = [
                 ['title' => 'BUET Robo Carnival 2023', 'desc' => 'Runners‑up, project presentation & firefighters', 'pdf' => 'assets/files/BUET Syed Mominul Islam.pdf'],
                 ['title' => 'itech_Expo IUBAT 2022', 'desc' => 'Oil‑free motorcycle & plastic project', 'pdf' => 'assets/files/IUBAT Syed Mominul Islam_4.pdf'],
                 ['title' => 'BEC Robo mania 2023, BUBT EEE Club', 'desc' => 'Participation certificate', 'pdf' => 'assets/files/BUBT Syed Mominul Islam_3.pdf'],
-                ['title' => 'Wordpress malware removal and Hack website recovery from Udemy', 'desc' => 'Outstanding performance', 'pdf' => 'assets/files/malware remove from website.pdf'],
+                ['title' => 'Wordpress malware removal and Hack website recovery from Udemy', 'desc' => 'july 7, 2024', 'pdf' => 'assets/files/malware remove from website.pdf'],
                 ['title' => 'Volunteer Appreciation', 'desc' => 'Food distribution drive', 'img' => 'assets/files/Syed Mominul Islam_s volunteer Certificate .png'],
-                ['title' => 'Master git and github from Udemy', 'desc' => 'Outstanding performance', 'pdf' => 'assets/files/GitHub udmy Certificate.pdf'],
-                ['title' => 'CERTIFICATE of ETHICAL HACKING from CMBD', 'desc' => 'Outstanding performance', 'pdf' => 'assets/files/ethical hacking.pdf'],
-                ['title' => 'English Spoken Certificate', 'desc' => 'Outstanding performance', 'pdf' => 'assets/files/DLI English Certificate.pdf'],
-                ['title' => 'Certificate of Publication about MikroTik', 'desc' => 'Outstanding performance', 'pdf' => 'assets/files/Certificate of Publication.pdf'],
-                ['title' => 'WORDPRESS & ECOMMERCE from CMBD', 'desc' => 'Outstanding performance', 'pdf' => 'assets/files/CMBD certificate.pdf'],
+                ['title' => 'Master git and github from Udemy', 'desc' => 'march 10, 2023', 'pdf' => 'assets/files/GitHub udmy Certificate.pdf'],
+                ['title' => 'CERTIFICATE of ETHICAL HACKING from CMBD', 'desc' => '1 6 / 0 9 / 2 0 2 3', 'pdf' => 'assets/files/ethical hacking.pdf'],
+                ['title' => 'English Spoken Certificate', 'desc' => '01-08-2021', 'pdf' => 'assets/files/DLI English Certificate.pdf'],
+                ['title' => 'Certificate of Publication about MikroTik', 'desc' => '5, May 2024', 'pdf' => 'assets/files/Certificate of Publication.pdf'],
+                ['title' => 'WORDPRESS & ECOMMERCE from CMBD', 'desc' => '2 0 / 1 1 / 2 0 2 1', 'pdf' => 'assets/files/CMBD certificate.pdf'],
             ];
             foreach ($certificates as $cert) {
                 $pdfPath = isset($cert['pdf']) ? addslashes($cert['pdf']) : '';
@@ -82,7 +81,7 @@ include 'include/header.php';
                     <div class="mb-3">
                         <a href="https://web.facebook.com/photo/?fbid=182123877758734&set=pcb.182124174425371&_rdc=1&_rdr" target="_blank" class="btn btn-sm btn-outline-primary shadow-sm"><i class="fab fa-facebook me-2"></i>View Event Photos on Facebook</a>
                     </div>
-                    <div class="ratio ratio-16x9 bg-light mt-auto rounded d-flex align-items-center justify-content-center shadow-sm" style="overflow: hidden; background-image: url('assets/images/profile.jpg'); background-size: cover; background-position: center;">
+                    <div class="ratio ratio-16x9 bg-light mt-auto rounded d-flex align-items-center justify-content-center shadow-sm" style="overflow: hidden; background-image: url('assets/images/eca/Peace-Foundation-Winter-Relief.jpg'); background-size: cover; background-position: center;">
                         <div class="w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.5);">
                             <a href="https://web.facebook.com/photo/?fbid=182123877758734&set=pcb.182124174425371&_rdc=1&_rdr" target="_blank" class="text-white text-decoration-none">
                                 <i class="fas fa-external-link-alt fa-2x mb-2 d-block text-center"></i>
@@ -136,7 +135,7 @@ include 'include/header.php';
                     <div class="mb-3">
                         <a href="https://www.jagonews24.com/miscellaneous/news/960273" target="_blank" class="btn btn-sm btn-outline-primary shadow-sm"><i class="fas fa-newspaper me-2"></i>Read Full Article on Jago News 24</a>
                     </div>
-                    <div class="ratio ratio-16x9 bg-light mt-auto rounded d-flex align-items-center justify-content-center shadow-sm" style="overflow: hidden; background-image: url('assets/images/profile.jpg'); background-size: cover; background-position: center;">
+                    <div class="ratio ratio-16x9 bg-light mt-auto rounded d-flex align-items-center justify-content-center shadow-sm" style="overflow: hidden; background-image: url('assets/images/eca/Rajdhani Cleanliness Program.webp'); background-size: cover; background-position: center;">
                         <div class="w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.6);">
                             <a href="https://www.jagonews24.com/miscellaneous/news/960273" target="_blank" class="text-white text-decoration-none">
                                 <i class="fas fa-external-link-alt fa-2x mb-2 d-block text-center"></i>
@@ -158,7 +157,7 @@ include 'include/header.php';
                     <div class="mb-3">
                         <a href="https://web.facebook.com/permalink.php?story_fbid=206104099068700&id=100090073320459&_rdc=1&_rdr#" target="_blank" class="btn btn-sm btn-outline-primary shadow-sm"><i class="fab fa-facebook me-2"></i>View Post on Facebook</a>
                     </div>
-                    <div class="ratio ratio-16x9 bg-light mt-auto rounded d-flex align-items-center justify-content-center shadow-sm" style="overflow: hidden; background-image: url('assets/images/profile.jpg'); background-size: cover; background-position: center 30%;">
+                    <div class="ratio ratio-16x9 bg-light mt-auto rounded d-flex align-items-center justify-content-center shadow-sm" style="overflow: hidden; background-image: url('assets/images/eca/Encouraging Reading Habits.jpg'); background-size: cover; background-position: center 30%;">
                         <div class="w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.6);">
                             <a href="https://web.facebook.com/permalink.php?story_fbid=206104099068700&id=100090073320459&_rdc=1&_rdr#" target="_blank" class="text-white text-decoration-none">
                                 <i class="fas fa-external-link-alt fa-2x mb-2 d-block text-center"></i>
@@ -181,7 +180,7 @@ include 'include/header.php';
                         <a href="https://web.facebook.com/shariar.hossenimran.9/posts/776512176676958?_rdc=1&_rdr#" target="_blank" class="btn btn-sm btn-outline-primary shadow-sm mb-1"><i class="fab fa-facebook me-2"></i>View Post 1</a>
                         <a href="https://web.facebook.com/shariar.hossenimran.9/posts/777920216536154?_rdc=1&_rdr#" target="_blank" class="btn btn-sm btn-outline-primary shadow-sm mb-1"><i class="fab fa-facebook me-2"></i>View Post 2</a>
                     </div>
-                    <div class="ratio ratio-16x9 bg-light mt-auto rounded d-flex align-items-center justify-content-center shadow-sm" style="overflow: hidden; background-image: url('assets/images/profile.jpg'); background-size: cover; background-position: center;">
+                    <div class="ratio ratio-16x9 bg-light mt-auto rounded d-flex align-items-center justify-content-center shadow-sm" style="overflow: hidden; background-image: url('assets/images/eca/Sunamganj Flood Relief 2022.jpg'); background-size: cover; background-position: center;">
                         <div class="w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.6);">
                             <a href="https://web.facebook.com/shariar.hossenimran.9/posts/776512176676958?_rdc=1&_rdr#" target="_blank" class="text-white text-decoration-none">
                                 <i class="fas fa-external-link-alt fa-2x mb-2 d-block text-center"></i>
